@@ -1,0 +1,10 @@
+python-osc
+numpy
+playsound==1.2.2
+PyAudio; sys_platform == "win32"
+#PyAudioWPatch; sys_platform == "win32"
+SpeechRecognition
+
+# only needed for MacOS
+PyAudio; sys_platform == "darwin"
+pyobjc; sys_platform == "darwin"
