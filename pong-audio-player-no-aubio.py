@@ -147,6 +147,7 @@ def on_receive_scores(address, *args):
 def on_receive_level(address, *args):
     global curr_level
     print("> level now: " + str(args[0]))
+    curr_level = str(args[0])
     play_speech("level", 0)
 
 def on_receive_powerup(address, *args):
